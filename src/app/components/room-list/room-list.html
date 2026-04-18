@@ -1,0 +1,37 @@
+<div class="rooms-container">
+    <button class="back-btn" routerLink="/">
+        ← Back to Hotels
+    </button>
+
+</div>
+
+
+<div class="rooms-container">
+    <h2 class="page-title">Available Rooms</h2>
+
+    <div class="rooms-grid">
+        @for (room of hotelRooms; track $index) {
+        <div class="room-card">
+            <div class="room-image-wrapper">
+                @if (room.images && room.images.length > 0) {
+                <img [src]="room.images[0].source" [alt]="room.name">
+                } @else {
+                <img src="assets/default-room.jpg" alt="No image available">
+                }
+
+                <div class="price-tag">
+                    € {{ room.pricePerNight }} <span>a night</span>
+                </div>
+            </div>
+
+            <div class="room-details">
+                <h3 class="room-type">{{ room.name }}</h3>
+
+                <button class="book-now-btn">BOOK NOW</button>
+            </div>
+        </div>
+        } @empty {
+        <p class="no-rooms">No rooms available for this hotel.</p>
+        }
+    </div>
+</div>

@@ -1,0 +1,17 @@
+<div class="hotel-container">
+  <div class="hotel-grid">
+    @for (hotel of allHotels; track $index) {
+    <div class="hotel-card">
+      <div class="image-container">
+        <img [src]="hotel.featuredImage" [alt]="hotel.name">
+        <div class="button-overlay">
+          <button (click)="goToRooms(hotel.id)" class="view-btn">VIEW ROOMS</button>
+        </div>
+      </div>
+      <div class="hotel-footer">
+        <h3 class="hotel-title">{{ hotel.name }}</h3>
+      </div>
+    </div>
+    }
+  </div>
+</div>

@@ -1,0 +1,112 @@
+.rooms-container {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: sans-serif;
+}
+
+.page-title {
+    color: #444;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.rooms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.room-card {
+    background: white;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+}
+
+.room-image-wrapper {
+    position: relative;
+    height: 240px;
+    overflow: hidden;
+}
+
+.room-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.price-tag {
+    position: absolute;
+    top: 15px;
+    right: 0;
+    background-color: rgba(130, 209, 204, 0.9);
+    color: white;
+    padding: 8px 15px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.price-tag span {
+    font-size: 0.7rem;
+    font-weight: normal;
+    display: block;
+    text-align: right;
+}
+
+.room-details {
+    padding: 20px;
+    text-align: center;
+}
+
+.room-type {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.book-now-btn {
+    background-color: #82d1cc;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    width: 100%;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background 0.3s;
+}
+
+.book-now-btn:hover {
+    background-color: #6fbdb7;
+}
+
+.no-rooms {
+    text-align: center;
+    grid-column: 1 / -1;
+    color: #888;
+    font-style: italic;
+}
+
+.back-btn {
+    background: transparent;
+    border: 1px solid #82d1cc;
+    color: #82d1cc;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #82d1cc;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
